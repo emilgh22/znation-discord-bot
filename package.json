@@ -1,0 +1,14 @@
+{
+  "name": "znation-whitelist-ticket-bot",
+  "version": "1.0.0",
+  "description": "Discord whitelist og ticket bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1"
+  }
+}
